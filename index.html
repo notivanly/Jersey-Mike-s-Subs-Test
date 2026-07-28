@@ -360,41 +360,37 @@
 </main>
 
 <footer>
-  Built from Jersey Mike's public menu listings as a personal study aid — numbers, names, and ingredients can vary by store, region, and menu updates, so always confirm against your store's official training materials and manager before your shift. Not affiliated with or endorsed by Jersey Mike's Franchise Systems, Inc.
+  Built directly from this store's printed menu (10 cold subs, 8 cheese steaks) as a personal study aid. If the menu gets updated or you pick up new items, just ask for the data to be refreshed. Not affiliated with or endorsed by Jersey Mike's Franchise Systems, Inc.
 </footer>
 
 <script>
 // ---------------------------------------------------------------
 // MENU DATA
 // ---------------------------------------------------------------
-const MIKES_WAY = "Onions, lettuce, tomato, oil, vinegar, oregano & salt";
+const MIKES_WAY = "Onions, lettuce, tomatoes, spices & the juice";
 
 const COLD = [
-  {num:1,  name:"The BLT", ing:["Bacon","Lettuce","Tomato","Mayo"]},
-  {num:2,  name:"Jersey Shore's Favorite", ing:["Provolone","Ham","Cappacuolo"]},
-  {num:3,  name:"The American Classic (Ham & Provolone)", ing:["Ham","Provolone"]},
-  {num:4,  name:"The Number Four", ing:["Provolone","Prosciuttini","Cappacuolo"]},
-  {num:5,  name:"The Super Sub", ing:["Provolone","Ham","Prosciuttini","Cappacuolo"]},
-  {num:6,  name:"Roast Beef and Provolone", ing:["Roast Beef","Provolone"]},
-  {num:7,  name:"Turkey and Provolone", ing:["Turkey Breast","Provolone"]},
-  {num:8,  name:"Club Sub", ing:["Provolone","Ham","Turkey","Applewood Smoked Bacon","Mayo"]},
-  {num:9,  name:"Club Supreme", ing:["Swiss","Roast Beef","Turkey","Applewood Smoked Bacon","Mayo"]},
-  {num:10, name:"Tuna Fish", ing:["Tuna Salad (made fresh in-store)"]},
-  {num:11, name:"Stickball Special", ing:["Provolone","Ham","Salami"]},
-  {num:13, name:"The Original Italian", ing:["Provolone","Ham","Prosciuttini","Cappacuolo","Salami","Pepperoni"]},
+  {num:3,  name:"Ham & Provolone", ing:["Ham","Provolone"]},
+  {num:6,  name:"Roast Beef & Provolone", ing:["Roast Beef (USDA Choice top rounds, cooked on premises)","Provolone"]},
+  {num:7,  name:"Turkey & Provolone", ing:["Antibiotic-Free Turkey","Provolone"]},
+  {num:10, name:"Tuna Fish", ing:["Tuna Salad (freshly made on premises)"]},
   {num:14, name:"The Veggie", ing:["Swiss","Provolone","Green Bell Peppers"]},
+  {num:2,  name:"Jersey Shore's Favorite", ing:["Provolone","Ham","Cappacuolo"]},
+  {num:5,  name:"The Super Sub", ing:["Provolone","Ham","Prosciuttini","Cappacuolo"]},
+  {num:13, name:"The Original Italian", ing:["Provolone","Ham","Prosciuttini","Cappacuolo","Salami","Pepperoni"]},
+  {num:8,  name:"Club Sub", ing:["Antibiotic-Free Turkey","Ham","Provolone","Mayo"]},
+  {num:9,  name:"Club Supreme", ing:["Roast Beef","Antibiotic-Free Turkey","Swiss","Applewood Smoked Bacon","Mayo"]},
 ];
 
 const HOT = [
-  {num:17, name:"Mike's Famous Philly", ing:["Grilled Onions","Grilled Peppers","White American Cheese"]},
-  {num:26, name:"Bacon Ranch Chicken Cheese Steak", ing:["Applewood Smoked Bacon","Lettuce","Tomato","White American Cheese","Ranch Dressing"]},
-  {num:31, name:"California Chicken Cheese Steak", ing:["Lettuce","Tomato","Mayo","White American Cheese"]},
-  {num:42, name:"Chipotle Chicken Cheese Steak", ing:["Grilled Onions","Grilled Peppers","White American Cheese","Chipotle Mayo"]},
-  {num:43, name:"Chipotle Cheese Steak", ing:["Grilled Onions","Grilled Peppers","White American Cheese","Chipotle Mayo"]},
-  {num:44, name:"Buffalo Chicken Cheese Steak", ing:["Frank's Red Hot Sauce","Lettuce","Tomato","White American Cheese","Blue Cheese Dressing"]},
-  {num:55, name:"Big Kahuna Chicken Cheese Steak", ing:["Grilled Onions","Grilled Peppers","Mushrooms","Jalapeños","Extra White American Cheese"]},
-  {num:56, name:"Big Kahuna Cheese Steak", ing:["Grilled Onions","Grilled Peppers","Mushrooms","Jalapeños","Extra White American Cheese"]},
-  {num:64, name:"Grilled Portabella Mushroom & Swiss", ing:["Portabella Mushrooms","Grilled Onions","Green Bell Peppers","Swiss Cheese"]},
+  {num:16, name:"Mike's Chicken Philly", ing:["Grilled Chicken","Grilled Onions","Grilled Peppers","White American Cheese"]},
+  {num:26, name:"Chicken Bacon Ranch", ing:["Grilled Chicken","Applewood Smoked Bacon","Tomato","White American Cheese","Ranch Dressing"]},
+  {num:42, name:"Chipotle Chicken", ing:["Grilled Chicken","Grilled Onions","Grilled Peppers","White American Cheese","Chipotle Mayo"]},
+  {num:44, name:"Buffalo Chicken", ing:["Grilled Chicken","Frank's Red Hot Sauce","Lettuce","Tomato","White American Cheese","Blue Cheese Dressing"]},
+  {num:55, name:"Big Kahuna Chicken", ing:["Grilled Chicken","Grilled Onions","Grilled Peppers","Mushrooms","Jalapeños","Extra White American Cheese"]},
+  {num:17, name:"Mike's Famous Philly", ing:["Grilled Steak","Grilled Onions","Grilled Peppers","White American Cheese"]},
+  {num:43, name:"Chipotle", ing:["Grilled Steak","Grilled Onions","Grilled Peppers","White American Cheese","Chipotle Mayo"]},
+  {num:56, name:"The Big Kahuna", ing:["Grilled Steak","Grilled Onions","Grilled Peppers","Mushrooms","Jalapeños","Extra White American Cheese"]},
 ];
 
 const ALL = [...COLD, ...HOT];
